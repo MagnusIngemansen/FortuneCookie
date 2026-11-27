@@ -1,0 +1,14 @@
+======== Running on http://0.0.0.0:59903 ========
+(Press CTRL+C to quit)
+2026-11-17 19:20:02,099 OK from=3 to=2
+2026-11-17 19:20:02,103 ELECTION node=3 higher=[]
+2026-11-17 19:20:02,103 LEADER id=3 pod=local-3
+2026-11-17 19:20:02,106 OK from=3 to=1
+2026-11-17 19:20:02,109 OK from=3 to=2
+2026-11-17 19:20:02,111 ELECTION node=3 higher=[]
+2026-11-17 19:20:02,111 LEADER id=3 pod=local-3
+======== Running on http://0.0.0.0:59903 ========
+(Press CTRL+C to quit)
+2026-11-17 19:20:10,616 OK from=3 to=2
+2026-11-17 19:20:10,619 ELECTION node=3 higher=[]
+2026-11-17 19:20:10,619 LEADER id=3 pod=local-3

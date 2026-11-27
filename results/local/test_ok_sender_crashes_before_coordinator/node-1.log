@@ -1,0 +1,6 @@
+======== Running on http://0.0.0.0:56186 ========
+(Press CTRL+C to quit)
+2026-11-17 19:20:19,632 ELECTION node=1 higher=[2, 3]
+2026-11-17 19:20:21,657 Ingen COORDINATOR; starter valget igen
+2026-11-17 19:20:21,674 ELECTION node=1 higher=[2]
+2026-11-17 19:20:21,688 COORDINATOR id=2

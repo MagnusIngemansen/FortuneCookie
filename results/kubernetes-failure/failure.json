@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-17T18:49:00.403645+00:00",
+  "url": "http://127.0.0.1:61872",
+  "namespace": "fortune-demo",
+  "old_leader": "fortune-68449495d8-j6vd4",
+  "delete_started_ms": 3010.109,
+  "delete_command_ms": 233.129,
+  "first_new_leader": "fortune-68449495d8-cjv8z",
+  "first_new_cookie_after_delete_ms": 420.349,
+  "failed_requests_after_delete": 2,
+  "largest_success_gap_ms": 289.173,
+  "max_response_ms": 83.541,
+  "note": "Klientmåling inkl. pod-stop, routing og ledervalg. Se logs for selve valgforløbet."
+}

@@ -1,0 +1,17 @@
+{
+  "environment": "Lokale Python-processer; ikke Kubernetes",
+  "startup_convergence_ms": 3091.291,
+  "failover_convergence_ms": 3777.079,
+  "higher_node_rejoin_ms": 2133.929,
+  "concurrent_requests_ok": 100,
+  "checks": [
+    "højeste ID vinder",
+    "32 cookies",
+    "videresendelse",
+    "ingen proxy-løkke",
+    "lederfejl",
+    "højere ID vender tilbage",
+    "gentagne fejl",
+    "én overlevende"
+  ]
+}

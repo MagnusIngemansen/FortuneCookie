@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="da">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fortune cookies</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f5f2ec; margin: 0; }
+  main { max-width: 520px; margin: 15vh auto; padding: 32px; background: white;
+         border: 1px solid #ddd; border-radius: 8px; text-align: center; }
+  #fortune { min-height: 65px; line-height: 1.6; font-style: italic; }
+  button { background: #285e82; color: white; border: 0; padding: 12px 22px;
+           border-radius: 4px; cursor: pointer; font-size: 16px; }
+  button:disabled { opacity: .6; cursor: wait; }
+  #leader { color: #666; font-size: 12px; overflow-wrap: anywhere; }
+  @media (max-width: 600px) { main { margin: 12vh 16px; padding: 24px; } }
+</style>
+<main>
+  <h1>Fortune cookies</h1>
+  <p id="fortune" aria-live="polite">Tryk på knappen for at åbne en lykkekage.</p>
+  <button id="button" type="button">Åbn en lykkekage</button>
+  <p id="leader"></p>
+</main>
+<script>
+  const button = document.getElementById('button');
+  const fortune = document.getElementById('fortune');
+  const leader = document.getElementById('leader');
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    try {
+      const response = await fetch('/fortune', {cache: 'no-store', signal: AbortSignal.timeout(4000)});
+      if (!response.ok) throw new Error('Serveren er ved at vælge en leder. Prøv igen om lidt.');
+      const data = await response.json();
+      fortune.textContent = '“' + data.fortune + '”';
+      leader.textContent = 'Leder: ' + data.leader.name + ' · ID: ' + data.leader.id;
+    } catch (error) {
+      fortune.textContent = 'Kunne ikke hente en lykkekage. Prøv igen om lidt.';
+      leader.textContent = '';
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
+</html>

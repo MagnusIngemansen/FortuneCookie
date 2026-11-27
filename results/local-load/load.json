@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-17T18:18:16.649386+00:00",
+  "url": "http://127.0.0.1:18080",
+  "requests": 500,
+  "concurrency": 20,
+  "successful": 500,
+  "failed": 0,
+  "elapsed_s": 0.209,
+  "successful_per_second": 2395.6,
+  "successful_mean_ms": 6.666,
+  "successful_median_ms": 5.4239999999999995,
+  "successful_p95_ms": 12.119,
+  "successful_max_ms": 28.76
+}

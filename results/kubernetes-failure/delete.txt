@@ -1,0 +1,1 @@
+pod "fortune-68449495d8-j6vd4" deleted from fortune-demo namespace

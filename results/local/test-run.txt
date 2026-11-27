@@ -1,0 +1,9 @@
+test_election_failure_recovery_and_web (test_cluster.ClusterTest.test_election_failure_recovery_and_web) ... Executing <Task pending name='Task-2' coro=<ClusterTest.test_election_failure_recovery_and_web() running at C:\Users\Magn6\Desktop\Dist sys\p1-kubernetes\tests\test_cluster.py:106> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at C:\Users\Magn6\anaconda3\Lib\asyncio\tasks.py:751> cb=[_run_until_complete_cb() at C:\Users\Magn6\anaconda3\Lib\asyncio\base_events.py:181] created at C:\Users\Magn6\anaconda3\Lib\asyncio\runners.py:110> took 0.194 seconds
+Executing <Task pending name='Task-103' coro=<ClusterTest.asyncTearDown() running at C:\Users\Magn6\Desktop\Dist sys\p1-kubernetes\tests\test_cluster.py:155> wait_for=<Task pending name='Task-104' coro=<_wait_for_close() running at C:\Users\Magn6\anaconda3\Lib\site-packages\aiohttp\connector.py:123> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at C:\Users\Magn6\anaconda3\Lib\asyncio\tasks.py:751> cb=[Task.task_wakeup()] created at C:\Users\Magn6\anaconda3\Lib\site-packages\aiohttp\connector.py:497> cb=[_run_until_complete_cb() at C:\Users\Magn6\anaconda3\Lib\asyncio\base_events.py:181] created at C:\Users\Magn6\anaconda3\Lib\asyncio\runners.py:110> took 0.160 seconds
+ok
+test_ok_sender_crashes_before_coordinator (test_cluster.ClusterTest.test_ok_sender_crashes_before_coordinator) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 22.843s
+
+OK

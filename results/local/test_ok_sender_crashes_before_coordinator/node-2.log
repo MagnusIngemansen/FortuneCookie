@@ -1,0 +1,8 @@
+======== Running on http://0.0.0.0:56187 ========
+(Press CTRL+C to quit)
+2026-11-17 19:20:19,636 OK from=2 to=1
+2026-11-17 19:20:19,646 ELECTION node=2 higher=[3]
+2026-11-17 19:20:21,664 Ingen COORDINATOR; starter valget igen
+2026-11-17 19:20:21,676 OK from=2 to=1
+2026-11-17 19:20:21,684 ELECTION node=2 higher=[]
+2026-11-17 19:20:21,685 LEADER id=2 pod=local-2
