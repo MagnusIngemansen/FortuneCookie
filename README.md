@@ -53,7 +53,7 @@ These tests run separate Python processes locally, not in Kubernetes. Running th
 
 ## Results
 
-The included measurements were recorded on 17 November 2026 on Windows, using Python 3.14.6 locally, Python 3.12 in the container, aiohttp 3.14.1, Docker engine 29.9.3, Minikube 1.39.0 and Kubernetes 1.37.0.
+The included measurements were recorded on Windows, using Python 3.14.6 locally, Python 3.12 in the container, aiohttp 3.14.1, Docker engine 29.9.3, Minikube 1.39.0 and Kubernetes 1.37.0.
 
 - `results/kubernetes-load/`: load test (Section 4.1).
 - `results/local-load/`: single-process comparison (Section 4.1).
